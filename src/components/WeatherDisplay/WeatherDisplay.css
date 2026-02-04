@@ -1,0 +1,42 @@
+.weather-card {
+  padding: 20px;
+  padding-right: 100px;
+  background-color: #f0f0f0;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.8s ease-in-out;
+  position: relative;
+}
+/* Hover effect: lift + stronger shadow */
+.weather-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Breathing animation for the background icon */
+.weather-card {
+  animation: breathe 3s ease-in-out infinite;
+}
+
+/* Keyframes for weather icon breathing animation*/
+@keyframes breathe {
+  0% {
+    background-size: 70px;
+    opacity: 0.9;
+  }
+  50% {
+    background-size: 85px;
+    opacity: 1;
+  }
+  100% {
+    background-size: 70px;
+    opacity: 0.9;
+  }
+}
+
+/* Fade-in animation for card appearance */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
